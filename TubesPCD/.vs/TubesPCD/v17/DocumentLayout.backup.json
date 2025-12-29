@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\julia\\OneDrive\\Documents\\Kuliah\\Semester 5\\Pengolahan Citra Digital\\TubesPCD_4 (3)\\TubesPCD_4\\TubesPCD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{14789A7A-A40C-4CB2-998B-4838277DB5B7}|TubesPCD\\TubesPCD.csproj|c:\\users\\julia\\onedrive\\documents\\kuliah\\semester 5\\pengolahan citra digital\\tubespcd_4 (3)\\tubespcd_4\\tubespcd\\tubespcd\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{14789A7A-A40C-4CB2-998B-4838277DB5B7}|TubesPCD\\TubesPCD.csproj|solutionrelative:tubespcd\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{14789A7A-A40C-4CB2-998B-4838277DB5B7}|TubesPCD\\TubesPCD.csproj|c:\\users\\julia\\onedrive\\documents\\kuliah\\semester 5\\pengolahan citra digital\\tubespcd_4 (3)\\tubespcd_4\\tubespcd\\tubespcd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{14789A7A-A40C-4CB2-998B-4838277DB5B7}|TubesPCD\\TubesPCD.csproj|solutionrelative:tubespcd\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\julia\\OneDrive\\Documents\\Kuliah\\Semester 5\\Pengolahan Citra Digital\\TubesPCD_4 (3)\\TubesPCD_4\\TubesPCD\\TubesPCD\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "TubesPCD\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\julia\\OneDrive\\Documents\\Kuliah\\Semester 5\\Pengolahan Citra Digital\\TubesPCD_4 (3)\\TubesPCD_4\\TubesPCD\\TubesPCD\\MainWindow.xaml",
+              "RelativeToolTip": "TubesPCD\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-01T05:39:52.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\julia\\OneDrive\\Documents\\Kuliah\\Semester 5\\Pengolahan Citra Digital\\TubesPCD_4 (3)\\TubesPCD_4\\TubesPCD\\TubesPCD\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "TubesPCD\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\julia\\OneDrive\\Documents\\Kuliah\\Semester 5\\Pengolahan Citra Digital\\TubesPCD_4 (3)\\TubesPCD_4\\TubesPCD\\TubesPCD\\MainWindow.xaml.cs",
+              "RelativeToolTip": "TubesPCD\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAOoBAAAAAAAAAAAcwC8CAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T05:39:45.205Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

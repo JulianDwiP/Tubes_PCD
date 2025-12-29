@@ -1,0 +1,768 @@
+﻿<Window x:Class="TubesPCD.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TubesPCD"
+        mc:Ignorable="d"
+        Title="Digital Image Processing Tools" 
+        Height="705" 
+        Width="1200"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F7FA">
+
+    <Window.Resources>
+        <!-- Modern Button Style -->
+        <Style x:Key="ModernButton" TargetType="Button">
+            <Setter Property="Background" Value="#6C63FF"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="20,10"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="8"
+                                Padding="{TemplateBinding Padding}">
+                            <Border.Effect>
+                                <DropShadowEffect Color="#6C63FF" 
+                                                  BlurRadius="15" 
+                                                  ShadowDepth="0" 
+                                                  Opacity="0.3"/>
+                            </Border.Effect>
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#5A52E0"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Background" Value="#4B43C9"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Background" Value="#D1D5DB"/>
+                                <Setter Property="Foreground" Value="#9CA3AF"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Secondary Button Style -->
+        <Style x:Key="SecondaryButton" TargetType="Button" BasedOn="{StaticResource ModernButton}">
+            <Setter Property="Background" Value="#10B981"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="8"
+                                Padding="{TemplateBinding Padding}">
+                            <Border.Effect>
+                                <DropShadowEffect Color="#10B981" 
+                                                  BlurRadius="15" 
+                                                  ShadowDepth="0" 
+                                                  Opacity="0.3"/>
+                            </Border.Effect>
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#059669"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Background" Value="#047857"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Background" Value="#D1D5DB"/>
+                                <Setter Property="Foreground" Value="#9CA3AF"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Accent Button Style -->
+        <Style x:Key="AccentButton" TargetType="Button" BasedOn="{StaticResource ModernButton}">
+            <Setter Property="Background" Value="#F59E0B"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                CornerRadius="8"
+                                Padding="{TemplateBinding Padding}">
+                            <Border.Effect>
+                                <DropShadowEffect Color="#F59E0B" 
+                                                  BlurRadius="15" 
+                                                  ShadowDepth="0" 
+                                                  Opacity="0.3"/>
+                            </Border.Effect>
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#D97706"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Background" Value="#B45309"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter Property="Background" Value="#D1D5DB"/>
+                                <Setter Property="Foreground" Value="#9CA3AF"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Filter Button Style (Basis untuk tombol utilitas) -->
+        <Style x:Key="FilterButton" TargetType="Button">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="#374151"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="BorderBrush" Value="#E5E7EB"/>
+            <Setter Property="Padding" Value="18,12"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#F9FAFB"/>
+                                <Setter Property="BorderBrush" Value="#6C63FF"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Background" Value="#F3F4F6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Menu Item Header Style (MANDIRI - FIX XAML PARSE ERROR) -->
+        <Style x:Key="MenuHeaderButton" TargetType="MenuItem">
+            <Setter Property="Padding" Value="18,12"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="Foreground" Value="#374151"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="BorderBrush" Value="#E5E7EB"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="MenuItem">
+                        <Border Name="Border"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter ContentSource="Header" VerticalAlignment="Center" HorizontalAlignment="Center" />
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <!-- Mimic Hover/Focus of FilterButton -->
+                            <Trigger Property="IsHighlighted" Value="True">
+                                <Setter TargetName="Border" Property="Background" Value="#F9FAFB"/>
+                                <Setter TargetName="Border" Property="BorderBrush" Value="#6C63FF"/>
+                            </Trigger>
+                            <Trigger Property="IsSubmenuOpen" Value="True">
+                                <Setter TargetName="Border" Property="Background" Value="#F3F4F6"/>
+                                <Setter TargetName="Border" Property="BorderBrush" Value="#6C63FF"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Resources>
+                <!-- Tambahkan DropShadowEffect ke Border MenuItem utama -->
+                <Style TargetType="Border">
+                    <Setter Property="Effect">
+                        <Setter.Value>
+                            <DropShadowEffect Color="Black" BlurRadius="20" ShadowDepth="0" Opacity="0.05"/>
+                        </Setter.Value>
+                    </Setter>
+                </Style>
+            </Style.Resources>
+        </Style>
+
+        <!-- Toggle Button Style untuk Edit Menu -->
+        <Style x:Key="ToggleButtonEdit" TargetType="{x:Type ToggleButton}">
+            <!-- Set properti visual secara manual, meniru FilterButton -->
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="#374151"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="BorderBrush" Value="#E5E7EB"/>
+            <Setter Property="Padding" Value="18,12"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="Medium"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Content" Value="📝 Edit Gambar"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="{x:Type ToggleButton}">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="6"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center" 
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter Property="Background" Value="#F9FAFB"/>
+                                <Setter Property="BorderBrush" Value="#6C63FF"/>
+                            </Trigger>
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter Property="Background" Value="#F3F4F6"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+
+            <Style.Triggers>
+                <Trigger Property="IsChecked" Value="True">
+                    <Setter Property="Background" Value="#6C63FF"/>
+                    <Setter Property="Foreground" Value="White"/>
+                    <Setter Property="BorderBrush" Value="#6C63FF"/>
+                    <Setter Property="Content" Value="❌ Tutup Edit"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+    </Window.Resources>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Header Section (Row 0) -->
+        <Border Grid.Row="0" 
+                Background="White" 
+                Padding="25,20"
+                BorderThickness="0,0,0,1"
+                BorderBrush="#E5E7EB">
+            <Border.Effect>
+                <DropShadowEffect Color="Black" 
+                                  BlurRadius="20" 
+                                  ShadowDepth="0" 
+                                  Opacity="0.05"/>
+            </Border.Effect>
+            <Grid>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Center" HorizontalAlignment="Left">
+                    <!-- App Icon/Logo -->
+                    <Border Background="#6C63FF" 
+                            Width="45" 
+                            Height="45" 
+                            CornerRadius="10"
+                            Margin="0,0,15,0">
+                        <TextBlock Text="📸" 
+                                   FontSize="24" 
+                                   HorizontalAlignment="Center" 
+                                   VerticalAlignment="Center"/>
+                    </Border>
+                    <StackPanel>
+                        <TextBlock Text="Digital Image Processor" 
+                                   FontSize="22" 
+                                   FontWeight="Bold" 
+                                   Foreground="#1F2937"/>
+                        <TextBlock Text="Tugas Besar Pemrograman Citra Digital" 
+                                   FontSize="12" 
+                                   FontWeight="Medium"
+                                   Foreground="#6B7280"
+                                   Margin="0,2,0,0"/>
+                    </StackPanel>
+                </StackPanel>
+
+                <!-- Filter Buttons (Menggunakan Menu untuk Dropdown) -->
+                <StackPanel Orientation="Horizontal" 
+                            HorizontalAlignment="Right"
+                            VerticalAlignment="Center">
+                    
+                    <!-- Tombol filter bawaan yang dipertahankan -->
+                    <Button Content="Negatif" 
+                            Width="110" 
+                            Height="45"
+                            Margin="0,0,10,0"
+                            Style="{StaticResource FilterButton}" 
+                            x:Name="Btn_Negatif"
+                            IsEnabled="False"
+                            Click="BtnClick_Negatif"/>
+
+                    <Button Content="Threshold" 
+                            Width="110" 
+                            Height="45"
+                            Style="{StaticResource FilterButton}"
+                            x:Name="Btn_Treshold"
+                            IsEnabled="False"
+                            Click="BtnClick_Treshold"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+
+        <!-- Main Content Area (Row 1) -->
+        <Grid Grid.Row="1" Margin="25">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="2*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <!-- Column 0: Image Display Area -->
+            <Border Grid.Column="0" 
+                    Background="White"
+                    CornerRadius="12"
+                    Padding="20"
+                    Margin="0,0,20,0">
+                <Border.Effect>
+                    <DropShadowEffect Color="Black" 
+                                      BlurRadius="30" 
+                                      ShadowDepth="0" 
+                                      Opacity="0.08"/>
+                </Border.Effect>
+                <Grid>
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="*"/>
+                    </Grid.RowDefinitions>
+
+                    <!-- Image Title -->
+                    <TextBlock Grid.Row="0" 
+                               Text="Preview Citra" 
+                               FontSize="16" 
+                               FontWeight="SemiBold" 
+                               Foreground="#374151"
+                               Margin="0,0,0,15"/>
+
+                    <!-- Image Container -->
+                    <Border Grid.Row="1"
+                            Background="#F9FAFB"
+                            BorderBrush="#E5E7EB"
+                            BorderThickness="2"
+                            CornerRadius="8"
+                            ClipToBounds="True">
+                        <Grid>
+                            <!-- Placeholder when no image -->
+                            <StackPanel HorizontalAlignment="Center" 
+                                        VerticalAlignment="Center"
+                                        x:Name="PlaceholderPanel">
+                                <TextBlock Text="📁" 
+                                           FontSize="64" 
+                                           HorizontalAlignment="Center"
+                                           Opacity="0.3"/>
+                                <TextBlock Text="Tidak Ada Gambar" 
+                                           FontSize="16" 
+                                           FontWeight="Medium"
+                                           Foreground="#9CA3AF"
+                                           HorizontalAlignment="Center"
+                                           Margin="0,10,0,5"/>
+                                <TextBlock Text="Klik 'Pilih File' untuk memulai proses" 
+                                           FontSize="12" 
+                                           Foreground="#D1D5DB"
+                                           HorizontalAlignment="Center"/>
+                            </StackPanel>
+
+                            <!-- Image Display -->
+                            <!-- Image Display -->
+                            <Viewbox Stretch="Uniform" Margin="10">
+                                <Image Name="ImageDisplayArea" />
+                            </Viewbox>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </Border>
+
+            <!-- Column 1: Info and Tools Panel (Scrollable) -->
+            <Border Grid.Column="1" 
+                    Background="White"
+                    CornerRadius="12"
+                    Padding="20">
+                <Border.Effect>
+                    <DropShadowEffect Color="Black" 
+                                      BlurRadius="30" 
+                                      ShadowDepth="0" 
+                                      Opacity="0.08"/>
+                </Border.Effect>
+
+                <ScrollViewer VerticalScrollBarVisibility="Auto">
+
+                    <StackPanel>
+
+                        <!-- Pencerahan Slider -->
+                        <TextBlock Text="Pencerahan Citra (Brightness)" 
+                                   FontSize="14" 
+                                   FontWeight="SemiBold" 
+                                   Foreground="#374151"
+                                   Margin="0,0,0,10"/>
+                        <Slider Name="sliderPencerahan"
+                                Minimum="-100" 
+                                Maximum="100" 
+                                Value="0"
+                                LargeChange="10"
+                                SmallChange="1"
+                                IsEnabled="False"
+                                ValueChanged="SliderPencerahan_ValueChanged"
+                                Margin="0,0,0,20"/>
+
+                        <!-- Informasi Gambar -->
+                        <TextBlock Text="Informasi Gambar" 
+                                   FontSize="14" 
+                                   FontWeight="SemiBold" 
+                                   Foreground="#374151"
+                                   Margin="0,0,0,10"/>
+
+                        <!-- Info Item: Dimensi -->
+                        <Border Background="#F9FAFB" CornerRadius="8" Padding="11" Margin="0,0,0,10">
+                            <StackPanel>
+                                <TextBlock Text="Dimensi" FontSize="11" Foreground="#6B7280" FontWeight="Medium"/>
+                                <TextBlock x:Name="Txt_Dimensions" Text="- x -" FontSize="14" Foreground="#1F2937" FontWeight="SemiBold" Margin="0,4,0,0"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Info Item: Ukuran File -->
+                        <Border Background="#F9FAFB" CornerRadius="8" Padding="11" Margin="0,0,0,10">
+                            <StackPanel>
+                                <TextBlock Text="Ukuran File" FontSize="11" Foreground="#6B7280" FontWeight="Medium"/>
+                                <TextBlock x:Name="Txt_FileSize" Text="- KB" FontSize="13" Foreground="#1F2937" FontWeight="SemiBold" Margin="0,4,0,0"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Info Item: Format -->
+                        <Border Background="#F9FAFB" CornerRadius="8" Padding="11" Margin="0,0,0,20">
+                            <StackPanel>
+                                <TextBlock Text="Format" FontSize="11" Foreground="#6B7280" FontWeight="Medium"/>
+                                <TextBlock x:Name="Txt_Format" Text="-" FontSize="14" Foreground="#1F2937" FontWeight="SemiBold" Margin="0,4,0,0"/>
+                            </StackPanel>
+                        </Border>
+
+                        <!-- Quick Actions Header -->
+                        <TextBlock Text="Aksi Cepat" 
+                                   FontSize="14" 
+                                   FontWeight="SemiBold" 
+                                   Foreground="#374151"
+                                   Margin="0,0,0,10"/>
+
+                        <!-- Quick Action: Reset -->
+                        <Button Name="Btn_Reset" Content="🔄 Reset Gambar" Height="45" Margin="0,0,0,5" Click="BtnClick_Reset" IsEnabled="False" Style="{StaticResource FilterButton}"/>
+
+                        <!-- Quick Action: Operasi Aritmatika -->
+                        <Button Name="Btn_ToggleArithmetic"
+                                Content="Operasi Aritmatika"
+                                Height="45"
+                                Margin="0,0,0,5"
+                                Style="{StaticResource FilterButton}"
+                                Click="BtnClick_ToggleArithmetic"/>
+
+                        <StackPanel Name="ArithmeticOptionsPanel" Visibility="Collapsed" Margin="0,0,0,10">
+                            <Button Content="Penambahan Citra"  Name="Menu_AddImage"       Height="45" Margin="0,0,0,5" Style="{StaticResource FilterButton}" Click="BtnClick_ArithmeticAction"/>
+                            <Button Content="Pengurangan Citra" Name="Menu_SubtractImage"  Height="45" Margin="0,0,0,5" Style="{StaticResource FilterButton}" Click="BtnClick_ArithmeticAction"/>
+                            <Button Content="Perkalian Citra"   Name="Menu_MultiplyImage"  Height="45" Margin="0,0,0,5" Style="{StaticResource FilterButton}" Click="BtnClick_ArithmeticAction"/>
+                            <Button Content="Pembagian Citra"   Name="Menu_DivideImage"    Height="45"                      Style="{StaticResource FilterButton}" Click="BtnClick_ArithmeticAction"/>
+                        </StackPanel>
+
+                        <!-- Quick Action: Operasi Geometris -->
+                        <Button Name="Btn_ToggleGeometric"
+                                Content="Operasi Geometris"
+                                Height="45"
+                                Margin="0,0,0,5"
+                                Style="{StaticResource FilterButton}"
+                                Click="BtnClick_ToggleGeometric"/>
+
+                        <StackPanel Name="GeometricOptionsPanel" Visibility="Collapsed" Margin="0,0,0,10">
+                            <Button Content="Rotasi 90°"      Name="Menu_Rotate90"    Height="45" Margin="0,0,0,5" Style="{StaticResource FilterButton}" Click="BtnClick_GeometricAction"/>
+                            <Button Content="Rotasi 180°"     Name="Menu_Rotate180"   Height="45" Margin="0,0,0,5" Style="{StaticResource FilterButton}" Click="BtnClick_GeometricAction"/>
+                            <Button Content="Rotasi 270°"     Name="Menu_Rotate270"   Height="45" Margin="0,0,0,5" Style="{StaticResource FilterButton}" Click="BtnClick_GeometricAction"/>
+                            <Button Content="Translasi"       Name="Menu_Translation" Height="45" Margin="0,0,0,5" Style="{StaticResource FilterButton}" Click="BtnClick_GeometricAction"/>
+                            <TextBlock Text="Zoom (%)"
+                                       FontSize="12"
+                                       FontWeight="SemiBold"
+                                       Foreground="#374151"
+                                       Margin="0,5,0,5"/>
+
+                                <Slider Name="sliderZoom"
+                                        Minimum="10"
+                                        Maximum="300"
+                                        Value="100"
+                                        Height="45"
+                                        IsEnabled="False"
+                                        ValueChanged="SliderZoom_ValueChanged"/>
+                            <Button Content="Distorsi"        Name="Menu_Distortion"  Height="45"                    Style="{StaticResource FilterButton}" Click="BtnClick_GeometricAction"/>
+                        </StackPanel>
+
+                        <!-- Toggle Histogram Menu -->
+                        <Button Name="Btn_HistogramToggle"
+                                Content="📊 Histogram"
+                                Height="45"
+                                Margin="0,0,0,5"
+                                IsEnabled="False"
+                                Style="{StaticResource FilterButton}"
+                                Click="BtnClick_HistogramToggle"/>
+
+                                <!-- Panel opsi Histogram -->
+                                <StackPanel Name="HistogramOptionsPanel"
+                                            Visibility="Collapsed"
+                                            Margin="0,0,0,10">
+
+                                            <Button Name="Btn_HistogramRGB"
+                                                    Content="📊 Histogram Warna"
+                                                    Height="45"
+                                                    Margin="0,0,0,5"
+                                                    Style="{StaticResource FilterButton}"
+                                                    Click="BtnClick_Histogram"/>
+
+                                            <Button Name="Btn_HistogramEqualization"
+                                                    Content="⚖️ Histogram Equalization"
+                                                    Height="45"
+                                                    Style="{StaticResource FilterButton}"
+                                                    Click="BtnClick_HistogramEqualization"/>
+                                </StackPanel>
+
+                        <!-- Quick Action: Edit (Toggle Button) -->
+                        <ToggleButton Name="Btn_ToggleEditMenu" 
+                                      Height="45" 
+                                      Style="{StaticResource ToggleButtonEdit}" 
+                                      IsEnabled="False"
+                                      Margin="0,0,0,20">
+                            <ToggleButton.Triggers>
+                                <EventTrigger RoutedEvent="ToggleButton.Checked">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="EditOptionsPanel" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{x:Static Visibility.Visible}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                                <EventTrigger RoutedEvent="ToggleButton.Unchecked">
+                                    <BeginStoryboard>
+                                        <Storyboard>
+                                            <ObjectAnimationUsingKeyFrames Storyboard.TargetName="EditOptionsPanel" Storyboard.TargetProperty="Visibility">
+                                                <DiscreteObjectKeyFrame KeyTime="0" Value="{x:Static Visibility.Collapsed}"/>
+                                            </ObjectAnimationUsingKeyFrames>
+                                        </Storyboard>
+                                    </BeginStoryboard>
+                                </EventTrigger>
+                            </ToggleButton.Triggers>
+                        </ToggleButton>
+
+                        <StackPanel Name="EditOptionsPanel" Visibility="Collapsed">
+
+                            <TextBlock Text="Kanal Warna (Pemisahan)" 
+                                       FontSize="14" 
+                                       FontWeight="SemiBold" 
+                                       Foreground="#374151"
+                                       Margin="0,0,0,10"/>
+
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                                <Button Content="🟥 Red" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KanalRed"
+                                        Click="BtnClick_KanalWarna"/>
+                                <Button Content="🟩 Green" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KanalGreen"
+                                        Click="BtnClick_KanalWarna"/>
+                                <Button Content="🟦 Blue" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        x:Name="Btn_KanalBlue"
+                                        Click="BtnClick_KanalWarna"/>
+                            </StackPanel>
+
+
+                            <TextBlock Text="Filter Kernel" 
+                                       FontSize="14" 
+                                       FontWeight="SemiBold" 
+                                       Foreground="#374151"
+                                       Margin="0,0,0,10"/>
+
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                                <Button Content="🟥 Sharpness" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelSharpness"
+                                        Click="BtnClick_KernelSharpness"/>
+                                <Button Content="🟩 Blur" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelBlur"
+                                        Click="BtnClick_KernelBlur"/>
+                                <Button Content="🟦 Visual" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="95"
+                                        x:Name="Btn_KernelVisual"
+                                        Click="BtnClick_KernelVisual"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                                <Button Content="Contrast Stretching" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="155"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelContrast"
+                                        Click="BtnClick_KernelContrast"/>
+                                <Button Content="Image Smoothing" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="150"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelSmoothing"
+                                        Click="BtnClick_KernelSmoothing"/>
+                            </StackPanel>
+
+                            <TextBlock Text="Edge Detection" 
+                                       FontSize="14" 
+                                       FontWeight="SemiBold" 
+                                       Foreground="#374151"
+                                       Margin="0,0,0,10"/>
+
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                                <Button Content="Robert" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelRobert"
+                                        Click="BtnClick_KernelRobert"/>
+                                <Button Content="Prewitt" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelPrewitt"
+                                        Click="BtnClick_KernelPrewitt"/>
+                                <Button Content="Sobel" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelSobel"
+                                        Click="BtnClick_KernelSobel"/>
+                            </StackPanel>
+
+                            <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                                <Button Content="Canny" 
+                                        Style="{StaticResource FilterButton}"
+                                        Width="90"
+                                        Margin="0,0,8,0"
+                                        x:Name="Btn_KernelCanny"
+                                        Click="BtnClick_KernelCanny"/>
+                            </StackPanel>
+
+                            <Button Content="🔲 Grayscale (Rata-rata)" 
+                                    Style="{StaticResource FilterButton}"
+                                    x:Name="Btn_GrayscaleRataRata"
+                                    Click="BtnClick_GrayscaleRataRata"
+                                    Margin="0,0,0,10"/>
+
+                            <Button Content="🔲 Pewarnaan Semu" 
+                                    Style="{StaticResource FilterButton}"
+                                    x:Name="Btn_PewarnaanSemu"
+                                    Click="BtnClick_PewarnaanSemu"
+                                    Margin="0,0,0,10"/>
+
+                            <Button Content="🔲 Linear Stretch" 
+                                    Style="{StaticResource FilterButton}"
+                                    x:Name="Btn_LinearStretch"
+                                    Click="BtnClick_LinearStretch"
+                                    Margin="0,0,0,10"/>
+
+                            <Button Content="↩️ Reset View" 
+                                    Style="{StaticResource FilterButton}"
+                                    x:Name="Btn_ResetView"
+                                    Click="BtnClick_Reset"
+                                    Margin="0,0,0,20"/>
+
+                        </StackPanel>
+                        <!-- END: KANAL WARNA MENU -->
+
+                    </StackPanel>
+
+                </ScrollViewer>
+
+            </Border>
+        </Grid>
+
+        <!-- Footer/Action Buttons (Row 2) -->
+        <Border Grid.Row="2" 
+                Background="White" 
+                Padding="25,20"
+                BorderThickness="0,1,0,0"
+                BorderBrush="#E5E7EB">
+            <Border.Effect>
+                <DropShadowEffect Color="Black" 
+                                  BlurRadius="20" 
+                                  ShadowDepth="0" 
+                                  Opacity="0.05"
+                                  Direction="90"/>
+            </Border.Effect>
+            <Grid>
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                    <TextBlock Text="Ready" 
+                               FontSize="13" 
+                               Foreground="#10B981"
+                               FontWeight="Medium"
+                               VerticalAlignment="Center"
+                               Margin="0,0,10,0"/>
+                    <Ellipse Width="8" 
+                             Height="8" 
+                             Fill="#10B981"
+                             VerticalAlignment="Center"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" 
+                            HorizontalAlignment="Right">
+                    <Button Content="📁 Pilih File" 
+                            Width="140" 
+                            Height="45" 
+                            Margin="0,0,15,0"
+                            Style="{StaticResource ModernButton}"
+                            Click="BtnClick_PilihFile"/>
+
+                    <Button x:Name="Btn_SimpanTxt"
+                            Content="💾 Simpan RGB" 
+                            Width="150" 
+                            Height="45" 
+                            Margin="0,0,15,0"
+                            Style="{StaticResource SecondaryButton}"
+                            IsEnabled="False"
+                            Click="BtnClick_SimpanText"/>
+
+                    <Button x:Name="Btn_SimpanGambar"
+                            Content="⬇️ Simpan Gambar" 
+                            Width="170" 
+                            Height="45"
+                            Style="{StaticResource AccentButton}"
+                            IsEnabled="False"
+                            Click="BtnClick_SimpanGambar"/>
+                </StackPanel>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

@@ -1,0 +1,100 @@
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.exe
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.deps.json
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.runtimeconfig.json
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.dll
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.pdb
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.cache
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.lref
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.g.resources
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfoInputs.cache
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfo.cs
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.csproj.CoreCompileInputs.cache
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.dll
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\refint\TubesPCD.dll
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.pdb
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.genruntimeconfig.cache
+C:\Users\julia\source\repos\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\ref\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.exe
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.deps.json
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.runtimeconfig.json
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.pdb
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\App.g.cs
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.lref
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.baml
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.g.resources
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.GeneratedMSBuildEditorConfig.editorconfig
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfoInputs.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfo.cs
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.csproj.CoreCompileInputs.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\refint\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.pdb
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.genruntimeconfig.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\Pengolahan CItra Digital\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\ref\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.exe
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.deps.json
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.runtimeconfig.json
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.pdb
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\App.g.cs
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.lref
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.baml
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.g.resources
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.GeneratedMSBuildEditorConfig.editorconfig
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfoInputs.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfo.cs
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.csproj.CoreCompileInputs.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\refint\TubesPCD.dll
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.pdb
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.genruntimeconfig.cache
+D:\GUWE\KULIAH IF\SEMESTER 5 Teori\PENGOLAHAN CITRA DIGITAL\Tubes\Pertemuan 6\TubesPCD\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\ref\TubesPCD.dll
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.exe
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.deps.json
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.runtimeconfig.json
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.dll
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.pdb
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.g.cs
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\App.g.cs
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.cache
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.lref
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.baml
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.g.resources
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.GeneratedMSBuildEditorConfig.editorconfig
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfoInputs.cache
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfo.cs
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.csproj.CoreCompileInputs.cache
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.dll
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\refint\TubesPCD.dll
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.pdb
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.genruntimeconfig.cache
+D:\5. Semester 5\TUGAS\P. Citra\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\ref\TubesPCD.dll
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.cache
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD_MarkupCompile.lref
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.dll
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\refint\TubesPCD.dll
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.pdb
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.exe
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.deps.json
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.runtimeconfig.json
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.dll
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\bin\Debug\net8.0-windows\TubesPCD.pdb
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.g.resources
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfoInputs.cache
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.AssemblyInfo.cs
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.csproj.CoreCompileInputs.cache
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\TubesPCD.genruntimeconfig.cache
+C:\Users\julia\OneDrive\Documents\Kuliah\Semester 5\Pengolahan Citra Digital\TubesPCD_4 (3)\TubesPCD_4\TubesPCD\TubesPCD\obj\Debug\net8.0-windows\ref\TubesPCD.dll
