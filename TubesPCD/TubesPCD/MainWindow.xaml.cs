@@ -558,6 +558,67 @@ namespace TubesPCD
             ApplyLinearStretch();
         }
 
+        private void ApplyImageSlicing(byte targetIntensity, byte tolerance, bool keepBackground)
+        {
+            if (originalBitmap == null) return;
+
+            FormatConvertedBitmap srcBmp =
+                new FormatConvertedBitmap(originalBitmap, PixelFormats.Bgr32, null, 0);
+
+            int width = srcBmp.PixelWidth;
+            int height = srcBmp.PixelHeight;
+            int stride = width * 4;
+
+            byte[] src = new byte[height * stride];
+            byte[] dst = new byte[height * stride];
+            srcBmp.CopyPixels(src, stride, 0);
+
+            int min = targetIntensity - tolerance;
+            int max = targetIntensity + tolerance;
+
+            min = Math.Max(min, 0);
+            max = Math.Min(max, 255);
+
+            for (int i = 0; i < src.Length; i += 4)
+            {
+                byte gray = (byte)(
+                    0.299 * src[i + 2] +
+                    0.587 * src[i + 1] +
+                    0.114 * src[i]
+                );
+
+                bool inRange = (gray >= min && gray <= max);
+
+                byte output = inRange ? (byte)255 : (keepBackground ? gray : (byte)0);
+
+                dst[i] = output;
+                dst[i + 1] = output;
+                dst[i + 2] = output;
+                dst[i + 3] = 255;
+            }
+
+            BitmapSource result = BitmapSource.Create(
+                width, height,
+                srcBmp.DpiX, srcBmp.DpiY,
+                PixelFormats.Bgr32, null,
+                dst, stride);
+
+            tampil_hasil(result);
+        }
+
+        private void SliderImageSlicing_ValueChanged(object sender, RoutedPropertyChangedEventArgs<double> e)
+        {
+            if (originalBitmap == null) return;
+
+            byte target = (byte)sliderImageSlicingTarget.Value;
+            byte tolerance = (byte)sliderImageSlicingToleransi.Value;
+
+            ApplyImageSlicing(target, tolerance, true);
+        }
+
+
+
+
 
 
         private void BtnClick_Reset(object sender, RoutedEventArgs e)
@@ -740,6 +801,10 @@ namespace TubesPCD
             if (Menu_Rotate270 != null) Menu_Rotate270.IsEnabled = isEnabled;
             if (Menu_Translation != null) Menu_Translation.IsEnabled = isEnabled;
             if (Menu_Distortion != null) Menu_Distortion.IsEnabled = isEnabled;
+
+            if (sliderImageSlicingTarget != null) sliderImageSlicingTarget.IsEnabled = isEnabled;
+            if (sliderImageSlicingToleransi != null) sliderImageSlicingToleransi.IsEnabled = isEnabled;
+
         }
 
         private void ResetAppUI()

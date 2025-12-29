@@ -693,6 +693,42 @@
                                     Click="BtnClick_LinearStretch"
                                     Margin="0,0,0,10"/>
 
+                            <TextBlock Text="Image Slicing" 
+                                       FontSize="14" 
+                                       FontWeight="SemiBold" 
+                                       Foreground="#374151"
+                                       Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Target (nilai pusat)" 
+                                       FontSize="10" 
+                                       FontWeight="SemiBold" 
+                                       Foreground="#374151"
+                                       Margin="0,0,0,10"/>
+                            <Slider Name="sliderImageSlicingTarget"
+                                Minimum="0" 
+                                Maximum="255" 
+                                Value="0"
+                                LargeChange="10"
+                                SmallChange="1"
+                                IsEnabled="False"
+                                ValueChanged="SliderImageSlicing_ValueChanged"
+                                Margin="0,0,0,20"/>
+
+                            <TextBlock Text="Toleransi" 
+                                       FontSize="10" 
+                                       FontWeight="SemiBold" 
+                                       Foreground="#374151"
+                                       Margin="0,0,0,10"/>
+                            <Slider Name="sliderImageSlicingToleransi"
+                                Minimum="0" 
+                                Maximum="255" 
+                                Value="0"
+                                LargeChange="10"
+                                SmallChange="1"
+                                IsEnabled="False"
+                                ValueChanged="SliderImageSlicing_ValueChanged"
+                                Margin="0,0,0,20"/>
+
                             <Button Content="↩️ Reset View" 
                                     Style="{StaticResource FilterButton}"
                                     x:Name="Btn_ResetView"

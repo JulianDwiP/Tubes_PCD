@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TubesPCD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bd7364bcfb5b0e10dbaf71508dc0bc04688ef6be")]
 [assembly: System.Reflection.AssemblyProductAttribute("TubesPCD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TubesPCD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
